@@ -103,7 +103,7 @@ static/              - Static assets
 #### Option 1: From Source
 ```bash
 # Clone the repository
-git clone https://github.com/yourusername/secure-chat-app.git
+git clone https://github.com/Cyper-ID/GO_Web_Based_Chat_Application.git
 cd secure-chat-app
 
 # Build the application
@@ -116,7 +116,7 @@ go build -o chat-app .
 #### Option 2: Using Go Run
 ```bash
 # Clone and run directly
-git clone https://github.com/yourusername/secure-chat-app.git
+git clone https://github.com/Cyper-ID/GO_Web_Based_Chat_Application.git
 cd secure-chat-app
 go run . gui
 ```
@@ -356,7 +356,7 @@ We welcome contributions! Here's how to get started:
 - Update documentation
 
 ### Feature Requests
-- [Open an issue](https://github.com/yourusername/secure-chat-app/issues)
+- [Open an issue](https://github.com/Cyper-ID/GO_Web_Based_Chat_Application/issues)
 - Describe the feature in detail
 - Explain the use case
 - Consider submitting a PR
@@ -364,9 +364,6 @@ We welcome contributions! Here's how to get started:
 ## 📄 License
 
 This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
-
-### Reporting Security Issues
-**Please do not open GitHub issues for security vulnerabilities.** Instead, email security@example.com with details.
 
 ## 📈 Roadmap
 
