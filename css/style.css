@@ -1,0 +1,287 @@
+/* Base Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f0f0f0;
+}
+
+/* Login Page */
+.login-box {
+    background: white;
+    padding: 30px;
+    max-width: 400px;
+    margin: 50px auto;
+    border-radius: 5px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.login-box h2 {
+    text-align: center;
+    color: #333;
+    margin-bottom: 20px;
+}
+
+.login-box input {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    border: 1px solid #ddd;
+    border-radius: 3px;
+    font-size: 16px;
+}
+
+.login-box button {
+    width: 100%;
+    padding: 10px;
+    background: #007bff;
+    color: white;
+    border: none;
+    border-radius: 3px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.login-box button:hover {
+    background: #0056b3;
+}
+
+.error {
+    color: red;
+    text-align: center;
+    margin-top: 10px;
+}
+
+/* Chat Container */
+.chat-container {
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+    max-width: 1000px;
+    margin: 0 auto;
+    background: white;
+}
+
+/* Header */
+.header {
+    background: #007bff;
+    color: white;
+    padding: 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.header h2 {
+    margin: 0;
+}
+
+/* Main Content Area */
+.main-content {
+    display: flex;
+    flex: 1;
+    overflow: hidden;
+}
+
+/* Messages Area */
+.messages {
+    flex: 1;
+    padding: 20px;
+    overflow-y: auto;
+    background: #f8f9fa;
+}
+
+/* User Sidebar */
+.users-sidebar {
+    width: 250px;
+    background: #f8f9fa;
+    border-left: 1px solid #ddd;
+    padding: 15px;
+    overflow-y: auto;
+}
+
+.users-sidebar h3 {
+    margin-top: 0;
+    color: #495057;
+    border-bottom: 1px solid #dee2e6;
+    padding-bottom: 10px;
+}
+
+.user-list {
+    list-style: none;
+    padding: 0;
+}
+
+.user-item {
+    padding: 8px;
+    margin-bottom: 5px;
+    background: white;
+    border-radius: 3px;
+    border: 1px solid #dee2e6;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.user-item.typing {
+    border-left: 3px solid #007bff;
+}
+
+.typing-indicator {
+    color: #007bff;
+    font-size: 12px;
+    font-style: italic;
+}
+
+#typingIndicator {
+    margin-top: 10px;
+    font-size: 12px;
+    color: #666;
+    min-height: 20px;
+    padding: 5px;
+    background: #fff;
+    border-radius: 3px;
+    border: 1px solid #dee2e6;
+}
+
+/* Input Area */
+.input-area {
+    padding: 15px;
+    background: white;
+    border-top: 1px solid #ddd;
+    display: flex;
+}
+
+.input-area input {
+    flex: 1;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 3px;
+    font-size: 16px;
+}
+
+.input-area button {
+    margin-left: 10px;
+    padding: 10px 20px;
+    background: #28a745;
+    color: white;
+    border: none;
+    border-radius: 3px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.input-area button:hover {
+    background: #218838;
+}
+
+/* Logout Button */
+.logout-btn {
+    background: #dc3545;
+    padding: 8px 15px;
+    border: none;
+    color: white;
+    border-radius: 3px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.logout-btn:hover {
+    background: #c82333;
+}
+
+/* Message Styles */
+.message {
+    margin-bottom: 15px;
+    padding: 10px;
+    border-radius: 5px;
+    max-width: 70%;
+    word-wrap: break-word;
+}
+
+.my-message {
+    background: #007bff;
+    color: white;
+    margin-left: auto;
+}
+
+.other-message {
+    background: #e9ecef;
+    color: #333;
+}
+
+.system-message {
+    background: #fff3cd;
+    color: #856404;
+    text-align: center;
+    margin: 10px auto;
+    border: 1px solid #ffeaa7;
+    max-width: 90%;
+}
+
+.typing-message {
+    background: #f8f9fa;
+    color: #666;
+    font-style: italic;
+    margin: 5px auto;
+    padding: 5px 10px;
+    border-radius: 3px;
+    max-width: 80%;
+}
+
+.join-message {
+    background: #d1ecf1;
+    color: #0c5460;
+    text-align: center;
+    margin: 10px auto;
+    border: 1px solid #bee5eb;
+    max-width: 80%;
+}
+
+.leave-message {
+    background: #f8d7da;
+    color: #721c24;
+    text-align: center;
+    margin: 10px auto;
+    border: 1px solid #f5c6cb;
+    max-width: 80%;
+}
+
+.sender {
+    font-weight: bold;
+    margin-bottom: 5px;
+    font-size: 14px;
+}
+
+.time {
+    font-size: 12px;
+    opacity: 0.7;
+    text-align: right;
+    margin-top: 5px;
+}
+
+/* Scrollbar Styles */
+.messages::-webkit-scrollbar,
+.users-sidebar::-webkit-scrollbar {
+    width: 8px;
+}
+
+.messages::-webkit-scrollbar-track,
+.users-sidebar::-webkit-scrollbar-track {
+    background: #f1f1f1;
+}
+
+.messages::-webkit-scrollbar-thumb,
+.users-sidebar::-webkit-scrollbar-thumb {
+    background: #888;
+    border-radius: 4px;
+}
+
+.messages::-webkit-scrollbar-thumb:hover,
+.users-sidebar::-webkit-scrollbar-thumb:hover {
+    background: #555;
+}

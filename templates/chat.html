@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Chat Room - {{.Username}}</title>
+    <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+    <div class="chat-container">
+        <div class="header">
+            <h2>Chat Room</h2>
+            <div>
+                <span>Welcome, <strong>{{.Username}}</strong></span>
+                <form method="POST" action="/logout" style="display: inline;">
+                    <button type="submit" class="logout-btn">Logout</button>
+                </form>
+            </div>
+        </div>
+        
+        <div class="main-content">
+            <div class="messages" id="messages">
+                <!-- Messages loaded via JavaScript -->
+            </div>
+            <div class="users-sidebar">
+                <h3>Online Users (<span id="userCount">0</span>)</h3>
+                <ul class="user-list" id="userList">
+                    <!-- Users loaded via JavaScript -->
+                </ul>
+                <div id="typingIndicator"></div>
+            </div>
+        </div>
+        
+        <div class="input-area">
+            <input type="text" id="messageInput" placeholder="Type your message..." autofocus>
+            <button onclick="sendMessage()">Send</button>
+        </div>
+    </div>
+    
+    <script src="/static/js/utils.js"></script>
+    <script src="/static/js/chat.js"></script>
+    <script>
+        initChat("{{.Username}}");
+    </script>
+</body>
+</html>
